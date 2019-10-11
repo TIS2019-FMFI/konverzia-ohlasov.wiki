@@ -1,4 +1,4 @@
-# Zapisnica 1. stretnutia
+# Zapisnica 2. stretnutia
 
 Datum: 
 
